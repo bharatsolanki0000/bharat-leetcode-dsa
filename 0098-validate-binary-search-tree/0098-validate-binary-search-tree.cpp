@@ -11,18 +11,18 @@
  */
 class Solution {
 
-    bool solve(TreeNode* root, long long mini,long long maxi){
+    bool solve(TreeNode* root, long long mini, long long maxi){
 
-        if(root==nullptr){
+        if(!root){
             return true;
         }
 
-        bool leftSide=solve(root->left,mini,root->val);
-        bool rightSide=solve(root->right, root->val,maxi);
+        bool leftSide=solve(root->left, mini, root->val);
+        bool rightSide=solve(root->right, root->val, maxi);
 
-        bool condition=(root->val >mini && root->val< maxi);
+        bool compare=(root->val >mini && root->val< maxi);
 
-        if(leftSide && rightSide && condition){
+        if(leftSide && rightSide && compare){
             return true;
         }
 
@@ -30,10 +30,11 @@ class Solution {
     }
 public:
     bool isValidBST(TreeNode* root) {
-
+        
         if(!root->left && !root->right){
             return true;
         }
-        return solve(root,LLONG_MIN,LLONG_MAX);
+
+        return solve(root, LLONG_MIN, LLONG_MAX);
     }
 };
