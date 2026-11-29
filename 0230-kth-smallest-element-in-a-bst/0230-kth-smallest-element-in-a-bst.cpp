@@ -10,27 +10,30 @@
  * };
  */
 class Solution {
-    void inorder(TreeNode* root, int &count, int &k){
 
-        if(root==nullptr){
+    void inorder(TreeNode* root, int &k , int &count){
+
+        if(!root){
             return ;
         }
-        inorder(root->left,count,k);
 
+        inorder(root->left, k, count);
         k--;
+        
+        if(count!=-1){
+            return ;
+        }
+
         if(k==0){
             count=root->val;
             return ;
         }
-
-        inorder(root->right,count,k);
-
-
+        inorder(root->right, k, count);
     }
 public:
     int kthSmallest(TreeNode* root, int k) {
-        int ans=0;
-        inorder(root,ans,k);
-        return ans;
+        int count=-1;
+        inorder(root,k,count);
+        return count;
     }
 };
