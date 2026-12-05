@@ -77,6 +77,7 @@ with code and questions of my 100 days of dsa
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/3121-count-the-number-of-special-characters-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3612-process-string-with-special-operations-i](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/3612-process-string-with-special-operations-i) |
 | [3838-weighted-word-mapping](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/3838-weighted-word-mapping) |
 ## Bit Manipulation
@@ -107,6 +108,7 @@ with code and questions of my 100 days of dsa
 | [2075-decode-the-slanted-ciphertext](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/2075-decode-the-slanted-ciphertext) |
 | [2553-separate-the-digits-in-an-array](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/2553-separate-the-digits-in-an-array) |
 | [3360-stone-removal-game](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3612-process-string-with-special-operations-i](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/3612-process-string-with-special-operations-i) |
 | [3838-weighted-word-mapping](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/3838-weighted-word-mapping) |
 ## Array
@@ -719,6 +721,7 @@ with code and questions of my 100 days of dsa
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Backtracking
 |  |
 | ------- |
