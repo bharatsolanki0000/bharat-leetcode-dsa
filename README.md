@@ -441,6 +441,7 @@ with code and questions of my 100 days of dsa
 | [0124-binary-tree-maximum-path-sum](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0145-binary-tree-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0199-binary-tree-right-side-view) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -519,6 +520,7 @@ with code and questions of my 100 days of dsa
 | [0124-binary-tree-maximum-path-sum](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0145-binary-tree-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0199-binary-tree-right-side-view) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -708,6 +710,7 @@ with code and questions of my 100 days of dsa
 | [0144-binary-tree-preorder-traversal](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0234-palindrome-linked-list) |
@@ -745,6 +748,7 @@ with code and questions of my 100 days of dsa
 | [0096-unique-binary-search-trees](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0099-recover-binary-search-tree) |
+| [0173-binary-search-tree-iterator](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0173-binary-search-tree-iterator) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0450-delete-node-in-a-bst) |
@@ -766,6 +770,7 @@ with code and questions of my 100 days of dsa
 | ------- |
 | [0146-lru-cache](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0173-binary-search-tree-iterator) |
 | [0208-implement-trie-prefix-tree](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0208-implement-trie-prefix-tree) |
 | [0225-implement-stack-using-queues](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0232-implement-queue-using-stacks) |
@@ -955,4 +960,8 @@ with code and questions of my 100 days of dsa
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Iterator
+|  |
+| ------- |
+| [0173-binary-search-tree-iterator](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0173-binary-search-tree-iterator) |
 <!---LeetCode Topics End-->
