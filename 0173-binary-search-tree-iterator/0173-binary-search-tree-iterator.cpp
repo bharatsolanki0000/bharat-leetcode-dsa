@@ -10,41 +10,40 @@
  * };
  */
 class BSTIterator {
+public:
+    stack<TreeNode*> st;
 
-    void inorder(TreeNode* root, vector<int>&nums){
-
-
+    void getLeft(TreeNode*root, stack<TreeNode*> &st){
+        
         if(!root){
             return ;
         }
 
-        inorder(root->left, nums);
-        nums.push_back(root->val);
-        inorder(root->right,nums);
+        st.push(root);
+        getLeft(root->left, st);
+        
 
+        //getLeft(root->right,st);
 
     }
-public:
-    vector<int>nums;
-    int index;
-    int size;
-
     BSTIterator(TreeNode* root) {
-        
-        
-        inorder(root,nums);
-        index=0;
-        size=nums.size();
+        getLeft(root,st);
     }
     
     int next() {
-        
-        return nums[index++];
+        TreeNode* topper=st.top();
+        st.pop();
+
+        if(topper->right){
+            getLeft(topper->right,st);
+        }
+
+        return topper->val;
     }
     
     bool hasNext() {
         
-        return (index<size);
+        return (!st.empty());
     }
 };
 
