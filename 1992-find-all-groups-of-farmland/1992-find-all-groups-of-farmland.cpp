@@ -23,7 +23,7 @@ public:
             dfs(land, x + dr[i], y + dc[i], temp);
         }
     }
-    vector<vector<int>> findFarmland(vector<vector<int>>& land) {
+    vector<vector<int>> dfsSolve(vector<vector<int>>& land) {
 
         rowSize=land.size();
         colSize=land[0].size();
@@ -45,5 +45,53 @@ public:
         }
 
         return ans;
+    }
+
+    vector<vector<int>> solve2(vector<vector<int>>& land) {
+
+        rowSize=land.size();
+        colSize=land[0].size();
+        
+        vector<vector<int>>ans;
+        
+
+        for(int i=0;i<rowSize;i++){
+            for(int j=0;j<colSize;j++){
+
+                if(land[i][j]==1){
+
+                    vector<int> temp={i,j,i,j};
+                    
+                    int row=i;
+                    while(row<rowSize && land[row][j]==1){
+                        row++;
+                    }
+
+                    int col=j;
+                    while(col<colSize && land[i][col]==1){
+                        col++;
+                    }
+
+                    temp[2]=row-1;
+                    temp[3]=col-1;
+
+                    for(int k=i;k<row;k++){
+                        for(int l=j;l<col;l++){
+                            land[k][l]=0;
+                        }
+                    }
+
+                    ans.push_back(temp);
+                }
+            }
+        }
+
+        return ans;
+    }
+    vector<vector<int>> findFarmland(vector<vector<int>>& land) {
+        //return dfsSolve(land);
+
+        return solve2(land);
+
     }
 };
