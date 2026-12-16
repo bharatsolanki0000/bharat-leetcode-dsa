@@ -414,6 +414,7 @@ with code and questions of my 100 days of dsa
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0004-median-of-two-sorted-arrays) |
+| [0023-merge-k-sorted-lists](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -562,6 +563,7 @@ with code and questions of my 100 days of dsa
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0347-top-k-frequent-elements) |
@@ -672,6 +674,7 @@ with code and questions of my 100 days of dsa
 | [0002-add-two-numbers](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
@@ -692,6 +695,7 @@ with code and questions of my 100 days of dsa
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0148-sort-list) |
 ## Rolling Hash
 |  |
@@ -968,4 +972,8 @@ with code and questions of my 100 days of dsa
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0173-binary-search-tree-iterator) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/bharatsolanki0000/bharat-leetcode-dsa/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
